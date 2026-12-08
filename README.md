@@ -56,6 +56,7 @@ Hackathons-related awesome list.
 * [Awesome Hackathon](https://github.com/dribdat/awesome-hackathon) - An Awesome list like this one, linking to platforms, tools and guidelines for organizers of events.
 * [C# Corner Code Hackathon](https://www.c-sharpcorner.com/events/c-sharp-corner-code-hackathon) - A one day event which comprises of four challenges, out of which, you need to select any one challenge and complete within four hours.
 * [Facebook Hackathon](https://www.facebook.com/hackathon) - Hackathons by Facebook in cities around the world.
+* [GTM Hackathons](https://gtmhackathons.com/) - Free ($0) curated directory of online and hybrid AI agent, RevOps, outbound, Clay, and n8n hackathons with a public JSON API, RSS feed, and MCP server.
 * [Hackathon for Jira](https://marketplace.atlassian.com/apps/1214757/hackathon-for-jira?tab=overview&hosting=cloud) - App allows competitors and spectators to vote on hackathon teams using their phones and in general run a hackathon using the power of Jira.
 * [Open Jam](https://openjam.io/) - An annual, weekend-long open-source game jam.
 * [MIT Hacking Medicine](https://hackingmedicine.mit.edu/) - A group founded at MIT in 2011, comprising of MIT students and community members, aimed at energizing the healthcare community and accelerating medical innovation (with carrying out health hackathons).
